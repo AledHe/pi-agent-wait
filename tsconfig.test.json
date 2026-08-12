@@ -1,0 +1,30 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "NodeNext",
+    "moduleResolution": "NodeNext",
+    "strict": true,
+    "noUncheckedIndexedAccess": true,
+    "exactOptionalPropertyTypes": true,
+    "skipLibCheck": true,
+    "outDir": "build-test",
+    "rootDir": ".",
+    "rewriteRelativeImportExtensions": true,
+        "paths": {
+      "@earendil-works/pi-coding-agent": [
+        "./test-support/pi-coding-agent.d.ts"
+      ]
+    }
+  },
+  "include": [
+    "src/protocol.ts",
+    "src/runtime.ts",
+    "src/wait-ui.ts",
+    "src/interrupts.ts",
+    "src/background-work-provider.ts",
+    "src/wake-coordinator.ts",
+    "src/sanitize.ts",
+    "src/yield-guard.ts",
+    "test-support/pi-coding-agent.d.ts"
+  ]
+}

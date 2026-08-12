@@ -1,0 +1,18 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "NodeNext",
+    "moduleResolution": "NodeNext",
+    "strict": true,
+    "noUncheckedIndexedAccess": true,
+    "exactOptionalPropertyTypes": true,
+    "skipLibCheck": true,
+    "noEmit": true,
+    "allowImportingTsExtensions": true,
+        "paths": {
+      "@earendil-works/pi-coding-agent": ["./test-support/pi-coding-agent.d.ts"],
+      "typebox": ["./test-support/typebox.d.ts"]
+    }
+  },
+  "include": ["index.ts", "src/**/*.ts", "test-support/**/*.d.ts"]
+}

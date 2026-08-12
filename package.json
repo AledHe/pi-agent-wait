@@ -1,0 +1,47 @@
+{
+  "name": "pi-agent-wait",
+  "version": "0.6.0",
+  "description": "Interruptible, token-idle wait/yield primitives for Pi agents with aggregated host UI, batched wake coordination, event-driven background-task watches, and pi-subagents integration.",
+  "type": "module",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/AledHe/pi-agent-wait.git"
+  },
+  "keywords": [
+    "pi-package",
+    "pi-extension",
+    "agent",
+    "background-tasks",
+    "subagents"
+  ],
+  "files": [
+    "index.ts",
+    "src/",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=22.19.0"
+  },
+  "pi": {
+    "extensions": [
+      "./index.ts"
+    ]
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-ai": "*",
+    "@earendil-works/pi-coding-agent": "*",
+    "typebox": "*"
+  },
+  "scripts": {
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "build:test": "tsc -p tsconfig.test.json",
+    "test": "npm run build:test && node --test test/*.test.mjs",
+    "check": "npm run typecheck && npm test",
+    "typecheck:real": "tsc -p tsconfig.real.json --noEmit"
+  },
+  "devDependencies": {
+    "typescript": "^7.0.2"
+  }
+}

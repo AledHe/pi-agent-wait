@@ -1,0 +1,6 @@
+node_modules/
+build-test/
+.pi/
+*.tgz
+*.zip
+.DS_Store
